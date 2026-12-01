@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="div1">
+    <h1>Welcome to our website</h1>
+    <p>გთხოვთ შეავსოთ მოცემული ველი</p>
+    <form onsubmit="register(event)" >
+        <input type="text" class="firstname" placeholder="Firstname" required>
+        <input type="text" class="lastname" placeholder="Lastname" required>
+        <input type="email" class="email" placeholder="Email" required>
+        <input type="password" class="password" placeholder="Password" required>
+        <input type="password" class="confirmPassword" placeholder="Confirm Password" required>
+
+        <h3 class="result"></h3>
+       <a  href="../home.html" class="a2"> <button type="submit" class="btn">რეგისტრაცია</button ></a >
+        
+    </form>
+    <p class="p2">Already have an account?</p>
+        <a class="a1" href="#">Log In</a>
+        
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

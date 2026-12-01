@@ -1,0 +1,138 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.div1{
+    margin-left: 70vh;
+    margin-top: 20vh;
+    background-color: rgb(235, 233, 233);
+    width: 400px;
+    padding-left: 30px;
+    height: 550px;
+    padding-top: 30px;
+    border-radius: 10px;
+    animation: slideUp 1s ease;
+
+}
+@keyframes slideUp {
+    from{
+        transform: translateY(100px);
+        opacity: 0;
+    }
+    to{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+p{
+    margin-left: 30px;
+}
+h3{
+    margin-left: 80px;
+    margin-top: 10px;
+    padding-bottom: 15px;
+    color: red;
+    font-size: 15px;
+    
+}
+.div1 input{
+    display: flex;
+    padding: 10px;
+    margin-top: 20px;
+    padding-right: 150px;
+    border-top: 10px;
+    border-left: 10px;
+    border-right: 10px;
+    
+    
+}
+.a2{
+display: flex;
+justify-content: center;
+
+text-decoration: none;
+}
+.btn{
+margin-right: 22vh;
+padding: 10px 40px 10px 40px;
+border: none;
+background-color: red;
+color: white;
+border-radius: 5px;
+}
+.p2{
+    margin-left: 70px;
+    padding-top: 10px;
+}
+a{
+    margin-left: 130px;
+}
+
+@media (max-width: 800px) {
+    .div1 {
+        margin: 100px auto;
+        width: 380px;
+    }
+}
+
+@media (max-width: 600px) {
+    .div1 {
+        width: 90%;
+        height: auto;
+        min-height: 500px;
+        margin: 50px auto;
+        padding: 25px 15px;
+    }
+
+    h1 {
+        font-size: 23px;
+        text-align: center;
+    }
+
+    p {
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .div1 input {
+        width: 100%;
+        padding: 10px;
+    }
+
+    h3 {
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .btn {
+        display: block;
+        margin: 20px auto;
+    }
+
+    .p2 {
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .a1 {
+        display: block;
+        text-align: center;
+        margin: 10px 0;
+    }
+}
+
+@media (max-width: 350px) {
+    .div1 {
+        width: 95%;
+        padding: 20px 10px;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+
+    .btn {
+        padding: 10px 30px;
+    }
+}
